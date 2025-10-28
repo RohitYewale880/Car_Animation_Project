@@ -1,0 +1,66 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    background-image: url('../images/mountain.png');
+    height: 60vh;
+    background-repeat: repeat-x;
+    background-size: 50% 100%;
+    animation-name: picani;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+    animation-timing-function: linear;
+}
+
+.container-sm{
+    background-image: url('../images/tree.png');
+    height: 40vh;
+    background-repeat: repeat-x;
+    margin-top: -40vh;
+    background-size: 50% 100%;
+    animation-name: picani;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+    animation-timing-function: linear;
+}
+
+.container-md{
+    position: absolute;
+    width: 100%;
+    top: 39vh;
+}
+
+body{
+    overflow: hidden;
+}
+
+.carM{
+    animation-name: carani;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+    animation-timing-function: linear;
+}
+
+@keyframes carani{
+    0%{
+        margin-left: -20%;
+    }
+    100%{
+        margin-left: 100%;
+    }
+}
+
+@keyframes picani{
+    0%{
+       background-position: 0 0;
+    }
+    100%{
+       background-position: -100% 0;
+    }
+}
